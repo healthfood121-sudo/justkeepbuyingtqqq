@@ -291,7 +291,7 @@
 - [x] 277. LVMH (roic5 —, 현재 36KB) — 프랑스 상장(미국 SEC 분기 발표문 없음)이라 생략
 - [x] 278. LYV (roic5 —, 현재 21KB)
 - [x] 279. MAR (roic5 —, 현재 22KB)
-- [ ] 280. MCK (roic5 —, 현재 23KB)
+- [x] 280. MCK (roic5 —, 현재 23KB)
 - [ ] 281. MKL (roic5 —, 현재 22KB)
 - [ ] 282. MS (roic5 —, 현재 20KB)
 - [ ] 283. NDAQ (roic5 —, 현재 22KB)
