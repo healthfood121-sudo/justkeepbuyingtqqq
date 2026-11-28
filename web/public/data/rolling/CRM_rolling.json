@@ -5,19 +5,19 @@
   "benchmark": "S&P 500",
   "note": "",
   "current": {
-    "price": 180.62,
-    "pe": 16.5,
-    "divYield": 0.97,
+    "price": 198.21,
+    "pe": 18.1,
+    "divYield": 0.89,
     "eps": 10.93
   },
   "fullPeriod": {
     "start_date": "2004-06-23",
-    "end_date": "2026-11-21",
+    "end_date": "2026-11-28",
     "start_price": 4.2194,
-    "end_price": 180.62,
+    "end_price": 198.21,
     "years": 22.4,
-    "cagr": 18.25,
-    "multiple": 42.807
+    "cagr": 18.72,
+    "multiple": 46.9759
   },
   "stats": {
     "n": 12,
@@ -170,101 +170,101 @@
     {
       "buyYear": 2016,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 9.9,
-      "cagr": 10.52,
-      "multiple": 2.6887,
+      "cagr": 11.54,
+      "multiple": 2.9505,
       "isComplete": false,
-      "benchCagr": 13.92,
-      "diff": -3.4
+      "benchCagr": 14.52,
+      "diff": -2.98
     },
     {
       "buyYear": 2017,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 8.9,
-      "cagr": 6.84,
-      "multiple": 1.8005,
+      "cagr": 7.94,
+      "multiple": 1.9759,
       "isComplete": false,
-      "benchCagr": 13.06,
-      "diff": -6.22
+      "benchCagr": 13.72,
+      "diff": -5.78
     },
     {
       "buyYear": 2018,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 7.9,
-      "cagr": 3.82,
-      "multiple": 1.3439,
+      "cagr": 5.03,
+      "multiple": 1.4747,
       "isComplete": false,
-      "benchCagr": 15.48,
-      "diff": -11.66
+      "benchCagr": 16.24,
+      "diff": -11.21
     },
     {
       "buyYear": 2019,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 6.9,
-      "cagr": 1.81,
-      "multiple": 1.1318,
+      "cagr": 3.19,
+      "multiple": 1.242,
       "isComplete": false,
-      "benchCagr": 13.33,
-      "diff": -11.52
+      "benchCagr": 14.19,
+      "diff": -11.0
     },
     {
       "buyYear": 2020,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 5.9,
-      "cagr": -3.17,
-      "multiple": 0.8272,
+      "cagr": -1.63,
+      "multiple": 0.9077,
       "isComplete": false,
-      "benchCagr": 12.49,
-      "diff": -15.66
+      "benchCagr": 13.5,
+      "diff": -15.13
     },
     {
       "buyYear": 2021,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 4.9,
-      "cagr": -6.38,
-      "multiple": 0.7243,
+      "cagr": -4.57,
+      "multiple": 0.7948,
       "isComplete": false,
-      "benchCagr": 9.44,
-      "diff": -15.82
+      "benchCagr": 10.62,
+      "diff": -15.19
     },
     {
       "buyYear": 2022,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 3.9,
-      "cagr": 8.8,
-      "multiple": 1.3882,
+      "cagr": 11.37,
+      "multiple": 1.5234,
       "isComplete": false,
-      "benchCagr": 17.91,
-      "diff": -9.11
+      "benchCagr": 19.47,
+      "diff": -8.1
     },
     {
       "buyYear": 2023,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 2.9,
-      "cagr": -11.63,
-      "multiple": 0.6995,
+      "cagr": -8.69,
+      "multiple": 0.7676,
       "isComplete": false,
-      "benchCagr": 15.13,
-      "diff": -26.76
+      "benchCagr": 17.21,
+      "diff": -25.9
     },
     {
       "buyYear": 2024,
       "sellYear": 2026,
-      "sellDate": "2026-11-21",
+      "sellDate": "2026-11-28",
       "yearsActual": 1.9,
-      "cagr": -27.3,
-      "multiple": 0.5475,
+      "cagr": -23.43,
+      "multiple": 0.6008,
       "isComplete": false,
-      "benchCagr": 10.24,
-      "diff": -37.54
+      "benchCagr": 13.33,
+      "diff": -36.76
     }
   ],
   "loss5y": [],
