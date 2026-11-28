@@ -277,7 +277,7 @@
 - [x] 263. CVLT (roic5 —, 현재 25KB)
 - [x] 264. DEO (roic5 —, 현재 31KB) — 해외 기업(반기 보고)이라 분기 발표문 없음, 생략
 - [x] 265. DXCM (roic5 —, 현재 25KB)
-- [ ] 266. ETN (roic5 —, 현재 25KB)
+- [x] 266. ETN (roic5 —, 현재 25KB)
 - [ ] 267. FTNT (roic5 —, 현재 24KB)
 - [ ] 268. GE (roic5 —, 현재 25KB)
 - [ ] 269. GL (roic5 —, 현재 24KB)
