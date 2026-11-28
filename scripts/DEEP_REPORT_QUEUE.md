@@ -297,7 +297,7 @@
 - [x] 283. NDAQ (roic5 —, 현재 22KB)
 - [x] 284. NET (roic5 —, 현재 18KB)
 - [x] 285. NMIH (roic5 —, 현재 19KB)
-- [ ] 286. ORCL (roic5 —, 현재 23KB)
+- [x] 286. ORCL (roic5 —, 현재 23KB)
 - [ ] 287. OWNER (roic5 —, 현재 11KB)
 - [ ] 288. PGR (roic5 —, 현재 29KB)
 - [ ] 289. PLMR (roic5 —, 현재 19KB)
