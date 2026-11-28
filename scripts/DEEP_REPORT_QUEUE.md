@@ -284,8 +284,8 @@
 - [x] 270. HIG (roic5 —, 현재 25KB)
 - [x] 271. IBKR (roic5 —, 현재 27KB)
 - [x] 272. ICE (roic5 —, 현재 22KB)
-- [ ] 273. ITX (roic5 —, 현재 18KB)
-- [ ] 274. JNJ (roic5 —, 현재 22KB)
+- [x] 273. ITX (roic5 —, 현재 18KB) — 스페인 상장(미국 SEC 분기 발표문 없음)이라 생략
+- [x] 274. JNJ (roic5 —, 현재 22KB)
 - [ ] 275. JPM (roic5 —, 현재 20KB)
 - [ ] 276. KLAC (roic5 —, 현재 22KB)
 - [ ] 277. LVMH (roic5 —, 현재 36KB)
