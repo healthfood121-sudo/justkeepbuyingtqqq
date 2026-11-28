@@ -279,7 +279,7 @@
 - [x] 265. DXCM (roic5 —, 현재 25KB)
 - [x] 266. ETN (roic5 —, 현재 25KB)
 - [x] 267. FTNT (roic5 —, 현재 24KB)
-- [ ] 268. GE (roic5 —, 현재 25KB)
+- [x] 268. GE (roic5 —, 현재 25KB)
 - [ ] 269. GL (roic5 —, 현재 24KB)
 - [ ] 270. HIG (roic5 —, 현재 25KB)
 - [ ] 271. IBKR (roic5 —, 현재 27KB)
