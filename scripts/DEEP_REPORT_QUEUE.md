@@ -283,7 +283,7 @@
 - [x] 269. GL (roic5 —, 현재 24KB)
 - [x] 270. HIG (roic5 —, 현재 25KB)
 - [x] 271. IBKR (roic5 —, 현재 27KB)
-- [ ] 272. ICE (roic5 —, 현재 22KB)
+- [x] 272. ICE (roic5 —, 현재 22KB)
 - [ ] 273. ITX (roic5 —, 현재 18KB)
 - [ ] 274. JNJ (roic5 —, 현재 22KB)
 - [ ] 275. JPM (roic5 —, 현재 20KB)
