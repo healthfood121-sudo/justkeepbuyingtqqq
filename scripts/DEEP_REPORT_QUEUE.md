@@ -274,7 +274,7 @@
 - [x] 260. CINF (roic5 —, 현재 24KB)
 - [x] 261. CME (roic5 —, 현재 30KB)
 - [x] 262. CRWD (roic5 —, 현재 21KB)
-- [ ] 263. CVLT (roic5 —, 현재 25KB)
+- [x] 263. CVLT (roic5 —, 현재 25KB)
 - [ ] 264. DEO (roic5 —, 현재 31KB)
 - [ ] 265. DXCM (roic5 —, 현재 25KB)
 - [ ] 266. ETN (roic5 —, 현재 25KB)
