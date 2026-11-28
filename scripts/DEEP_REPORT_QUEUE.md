@@ -280,7 +280,7 @@
 - [x] 266. ETN (roic5 —, 현재 25KB)
 - [x] 267. FTNT (roic5 —, 현재 24KB)
 - [x] 268. GE (roic5 —, 현재 25KB)
-- [ ] 269. GL (roic5 —, 현재 24KB)
+- [x] 269. GL (roic5 —, 현재 24KB)
 - [ ] 270. HIG (roic5 —, 현재 25KB)
 - [ ] 271. IBKR (roic5 —, 현재 27KB)
 - [ ] 272. ICE (roic5 —, 현재 22KB)
