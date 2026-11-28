@@ -294,7 +294,7 @@
 - [x] 280. MCK (roic5 —, 현재 23KB)
 - [x] 281. MKL (roic5 —, 현재 22KB) — 분기 발표문을 따로 내지 않아 분기 표 생략, 보유 기록만 추가
 - [x] 282. MS (roic5 —, 현재 20KB)
-- [ ] 283. NDAQ (roic5 —, 현재 22KB)
+- [x] 283. NDAQ (roic5 —, 현재 22KB)
 - [ ] 284. NET (roic5 —, 현재 18KB)
 - [ ] 285. NMIH (roic5 —, 현재 19KB)
 - [ ] 286. ORCL (roic5 —, 현재 23KB)
