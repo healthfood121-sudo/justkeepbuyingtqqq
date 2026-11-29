@@ -302,7 +302,7 @@
 - [x] 288. PGR (roic5 —, 현재 29KB)
 - [x] 289. PLMR (roic5 —, 현재 19KB)
 - [x] 290. PLTR (roic5 —, 현재 19KB)
-- [ ] 291. PSA (roic5 —, 현재 21KB)
+- [x] 291. PSA (roic5 —, 현재 21KB)
 - [ ] 292. QLYS (roic5 —, 현재 28KB)
 - [ ] 293. RJF (roic5 —, 현재 21KB)
 - [x] 294. RMS (roic5 —, 현재 124KB)
