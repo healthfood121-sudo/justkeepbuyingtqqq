@@ -301,7 +301,7 @@
 - [x] 287. OWNER (roic5 —, 현재 11KB) — 리포트가 아닌 주주 카드 데이터 파일이라 해당 없음
 - [x] 288. PGR (roic5 —, 현재 29KB)
 - [x] 289. PLMR (roic5 —, 현재 19KB)
-- [ ] 290. PLTR (roic5 —, 현재 19KB)
+- [x] 290. PLTR (roic5 —, 현재 19KB)
 - [ ] 291. PSA (roic5 —, 현재 21KB)
 - [ ] 292. QLYS (roic5 —, 현재 28KB)
 - [ ] 293. RJF (roic5 —, 현재 21KB)
