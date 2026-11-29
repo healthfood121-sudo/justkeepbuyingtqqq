@@ -119,6 +119,15 @@ sub = get(f'https://data.sec.gov/submissions/CIK{cik:010d}.json').json()
 rec = sub['filings']['recent']
 rows = [(rec['filingDate'][i], rec['accessionNumber'][i]) for i in range(len(rec['form']))
         if rec['form'][i] == FORM and (FORM != '8-K' or ALL8K or '2.02' in (rec.get('items') or [''] * 9999)[i])]
+# 공시가 아주 많은 회사(JPM·MS 등)는 'recent'에 최근 1년치만 들어 있다 — 모자라면 예전 공시 목록 파일도 읽는다
+if len(rows) < limit:
+    for f in sub['filings'].get('files', []):
+        old = get('https://data.sec.gov/submissions/' + f['name']).json()
+        rows += [(old['filingDate'][i], old['accessionNumber'][i]) for i in range(len(old['form']))
+                 if old['form'][i] == FORM and (FORM != '8-K' or ALL8K or '2.02' in (old.get('items') or [''] * 9999)[i])]
+        if len(set(rows)) >= limit:
+            break
+    rows = sorted(set(rows))
 rows = sorted(rows)[-limit:]
 print(t, cik, '실적 8-K', len(rows), flush=True)
 for date, acc in rows:
