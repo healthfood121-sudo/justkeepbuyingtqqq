@@ -9020,6 +9020,10 @@ function RmsFlow({ data }: { data: StockData }) {
 
       <Ch n="⑤" t="경영진과 역사" sub="경영진은 믿을 만한가(정직성·주주·성적표), 190년의 위기 극복, 경영권·승계·논란" />
       {R(['mgmt', 'history', 'know'])}
+      <Link href="/private/hermes-ceo" className="block rounded-xl border-2 border-amber-300 dark:border-amber-800 bg-amber-50/70 dark:bg-amber-950/30 p-4 hover:border-amber-500">
+        <p className="text-sm font-semibold text-gray-900 dark:text-white">🎙️ 역대 경영자 인터뷰 모음 (1837~2026) →</p>
+        <p className="text-xs text-gray-600 dark:text-gray-300 mt-0.5">장루이 뒤마·파트리크 토마·악셀 뒤마가 언론·방송·기자회견·주주총회에서 한 말, 그리고 해마다 쓴 연차보고서 편지. 날짜, 그때 상황, 왜 그 말을 했는지까지.</p>
+      </Link>
 
       <Ch n="⑥" t="투자 대가들은 어떻게 봤나" sub="찰리 멍거 인터뷰(원문·번역), 테리 스미스·베일리 기퍼드, 버핏·멍거 노트, 투자 원칙 10가지" />
       {R(['munger', 'investors'])}
