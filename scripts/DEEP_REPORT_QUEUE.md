@@ -311,4 +311,4 @@
 - [x] 297. TJX (roic5 —, 현재 22KB)
 - [x] 298. TRV (roic5 —, 현재 22KB)
 - [x] 299. VRSN (roic5 —, 현재 21KB)
-- [ ] 300. WRB (roic5 —, 현재 21KB)
+- [x] 300. WRB (roic5 —, 현재 21KB)
