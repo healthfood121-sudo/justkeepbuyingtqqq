@@ -14,6 +14,7 @@ import {
 import { Line } from 'react-chartjs-2'
 import Header from '@/components/Header'
 import { useTheme } from '@/components/ThemeProvider'
+import { TELEGRAM_URL } from '@/lib/telegram'
 
 ChartJS.register(CategoryScale, LinearScale, LineElement, PointElement, Tooltip, Legend)
 
@@ -209,6 +210,12 @@ export default function LivePage() {
         <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
           홈 화면의 &lsquo;오늘의 신호&rsquo;를 그대로 따랐다면 실제 TQQQ 가격으로 얼마가 됐는지 매일 하나씩 쌓는다.
           사이트가 신호를 공개하기 시작한 2026년 10월 2일 종가를 100으로 놓았다.
+        </p>
+        <p className="text-sm mb-4">
+          <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer"
+             className="inline-flex items-center gap-1.5 rounded-lg bg-sky-500 hover:bg-sky-600 dark:bg-sky-600 dark:hover:bg-sky-500 px-3 py-1.5 font-semibold text-white transition-colors">
+            텔레그램으로 매일 신호 받기 →
+          </a>
         </p>
         <div className="bg-blue-50 dark:bg-blue-500/10 border border-blue-200 dark:border-blue-500/30 rounded-xl px-5 py-4 mb-8 text-sm text-blue-800 dark:text-blue-200 leading-relaxed">
           <strong>왜 이 기록이 중요한가.</strong> 사이트의 모든 백테스트는 과거 데이터로 규칙을 고르고 같은 데이터로 성적을 낸 것이다.

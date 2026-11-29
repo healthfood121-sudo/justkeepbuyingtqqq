@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from 'react'
 import Link from 'next/link'
+import { TELEGRAM_URL } from '@/lib/telegram'
 
 interface Loc {
   ndx_price:  number
@@ -39,8 +40,6 @@ const ROWS: { key: 'S0' | 'D10GK'; name: string; rule: string }[] = [
   { key: 'D10GK', name: 'D10GK', rule: 'S0와 같은 매도 규칙 + 급락 때 RSI 조건으로 조기 재매수' },
 ]
 
-// 텔레그램 채널 주소 (Vercel 환경 변수 NEXT_PUBLIC_TELEGRAM_URL, 예: https://t.me/채널아이디) — 없으면 링크 숨김
-const TELEGRAM_URL = process.env.NEXT_PUBLIC_TELEGRAM_URL ?? ''
 
 const pct = (v: number) => `${v > 0 ? '+' : ''}${v.toFixed(1)}%`
 const num = (v: number) => v.toLocaleString('en-US', { maximumFractionDigits: 0 })
@@ -239,6 +238,19 @@ export default function WithdrawalSignal() {
         )
       })()}
 
+      <a
+        href={TELEGRAM_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mb-2 flex items-center justify-center gap-2 rounded-lg bg-sky-500 hover:bg-sky-600 dark:bg-sky-600 dark:hover:bg-sky-500 px-3 py-2 text-xs font-semibold text-white transition-colors"
+      >
+        <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.3 2 11.9c-1-.3-1-1 .2-1.5L20.6 3.3c.8-.3 1.6.2 1.3 1Z"/></svg>
+        <span className="flex flex-col items-start leading-tight">
+          <span>텔레그램으로 매일 신호 받기</span>
+          <span className="font-normal text-[11px] text-sky-100">매도·매수 신호가 뜨면 바로 알림</span>
+        </span>
+      </a>
+
       {(() => {
         const urgentCount = ROWS.filter(r => {
           const a = sig.strategies[r.key].action
@@ -306,14 +318,6 @@ export default function WithdrawalSignal() {
       <p className="text-[10px] text-gray-400 dark:text-gray-500 mt-2 leading-relaxed">
         매일 아침 7시 30분 자동 갱신 · 투자 권유 아님 ·{' '}
         <Link href="/live" className="underline text-purple-600 dark:text-purple-300 whitespace-nowrap">공개 이후 실제 성적</Link>
-        {TELEGRAM_URL && (
-          <>
-            {' · '}
-            <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" className="underline text-purple-600 dark:text-purple-300">
-              텔레그램으로 신호 알림 받기
-            </a>
-          </>
-        )}
       </p>
     </div>
   )
