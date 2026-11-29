@@ -298,8 +298,8 @@
 - [x] 284. NET (roic5 —, 현재 18KB)
 - [x] 285. NMIH (roic5 —, 현재 19KB)
 - [x] 286. ORCL (roic5 —, 현재 23KB)
-- [ ] 287. OWNER (roic5 —, 현재 11KB)
-- [ ] 288. PGR (roic5 —, 현재 29KB)
+- [x] 287. OWNER (roic5 —, 현재 11KB) — 리포트가 아닌 주주 카드 데이터 파일이라 해당 없음
+- [x] 288. PGR (roic5 —, 현재 29KB)
 - [ ] 289. PLMR (roic5 —, 현재 19KB)
 - [ ] 290. PLTR (roic5 —, 현재 19KB)
 - [ ] 291. PSA (roic5 —, 현재 21KB)
