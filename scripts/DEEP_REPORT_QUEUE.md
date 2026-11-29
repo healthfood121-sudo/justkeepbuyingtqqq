@@ -307,7 +307,7 @@
 - [x] 293. RJF (roic5 —, 현재 21KB)
 - [x] 294. RMS (roic5 —, 현재 124KB)
 - [x] 295. SCHW (roic5 —, 현재 22KB)
-- [ ] 296. STZ (roic5 —, 현재 36KB)
+- [x] 296. STZ (roic5 —, 현재 36KB)
 - [ ] 297. TJX (roic5 —, 현재 22KB)
 - [ ] 298. TRV (roic5 —, 현재 22KB)
 - [ ] 299. VRSN (roic5 —, 현재 21KB)
