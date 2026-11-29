@@ -2,7 +2,6 @@
 
 import { useState, useRef, useEffect, Suspense, type ReactNode } from 'react'
 import { useRouter, usePathname, useSearchParams } from 'next/navigation'
-import CocoReport from './reports/CocoReport'
 import BigReport, { type BigReportData } from './reports/BigReport'
 import { AMZN_REPORT, GOOGL_REPORT, MSFT_REPORT } from './reports/bigData'
 import { META_REPORT } from './reports/metaData'
@@ -6970,8 +6969,10 @@ function ValueClockCore({ cur, anchors: rawAnchors, monthly, last, g, sharesOut,
     if (peExclude && peExMid != null) peMarks.push({ k: peExclude.label, short: '거품 제외', v: peExMid, c: 'bg-amber-500 text-amber-600 dark:text-amber-400' })
   }
   if (pe10.length >= 24 && yrsUsed > 10) peMarks.push({ k: '10년 평균', short: '10년평균', v: avg(pe10), c: 'bg-gray-500 text-gray-500 dark:text-gray-400' })
-  if (pe5.length >= 24) peMarks.push({ k: '5년 평균', short: '5년평균', v: avg(pe5), c: 'bg-gray-400 text-gray-500 dark:text-gray-400' })
+  if (pe5.length >= 24 && !(enough && yrsUsed <= 5)) peMarks.push({ k: '5년 평균', short: '5년평균', v: avg(pe5), c: 'bg-gray-400 text-gray-500 dark:text-gray-400' })
   if (peNow != null && peNow > 0 && peNow < 200) peMarks.push({ k: '지금', short: '지금', v: peNow, c: 'bg-gray-900 dark:bg-white text-gray-900 dark:text-white' })
+  // 같은 이름 눈금이 두 번 들어가지 않게(예: 기록이 5년뿐이면 'N년 평균'과 '5년 평균'이 겹침)
+  for (let i = peMarks.length - 1; i >= 0; i--) if (peMarks.findIndex(m => m.k === peMarks[i].k) !== i) peMarks.splice(i, 1)
   const sMin = Math.max(1, Math.floor(Math.min(5, ...peMarks.map(m => m.v))))
   const sMax = Math.min(200, Math.ceil(Math.max(80, ...peMarks.map(m => m.v + 2))))
   const pctOf = (v: number) => (Math.min(sMax, Math.max(sMin, v)) - sMin) / (sMax - sMin)
@@ -7135,11 +7136,11 @@ function ValueClockCore({ cur, anchors: rawAnchors, monthly, last, g, sharesOut,
         {/* 눈금자: 바 아래 세로선 + 이름·배수 (손잡이 중심에 맞춤) */}
         {marksSorted.length > 0 && (
           <div className="relative h-14 -mt-1" aria-hidden>
-            {marksSorted.map(m => {
+            {marksSorted.map((m, mi) => {
               const pct = pctOf(m.v)
               const left = `calc(${(pct * 100).toFixed(2)}% + ${((0.5 - pct) * 16).toFixed(1)}px)`
               return (
-                <div key={m.k} className="absolute top-0 flex flex-col items-center -translate-x-1/2" style={{ left }}>
+                <div key={`${m.k}-${mi}`} className="absolute top-0 flex flex-col items-center -translate-x-1/2" style={{ left }}>
                   <div className={`w-px ${m.c.split(' ')[0]}`} style={{ height: 6 + m.row * 14 }} />
                   <span className={`text-[10px] leading-none whitespace-nowrap tabular-nums ${m.c.split(' ').slice(1).join(' ')}`}>
                     {m.short} {m.v.toFixed(0)}
@@ -7151,8 +7152,8 @@ function ValueClockCore({ cur, anchors: rawAnchors, monthly, last, g, sharesOut,
         )}
         {peMarks.length > 0 && (
           <div className="flex flex-wrap gap-1">
-            {peMarks.map(m => (
-              <button key={m.k} type="button" onClick={() => setPePick(Math.round(m.v))}
+            {peMarks.map((m, mi) => (
+              <button key={`${m.k}-${mi}`} type="button" onClick={() => setPePick(Math.round(m.v))}
                 className={`text-[11px] px-1.5 py-0.5 rounded border tabular-nums ${Math.round(m.v) === fairPe ? 'border-blue-600 bg-blue-50 dark:bg-blue-900/20' : 'border-gray-200 dark:border-gray-700'} ${m.c.split(' ').slice(1).join(' ')}`}>
                 {m.k} {m.v.toFixed(1)}배
               </button>
@@ -7200,11 +7201,11 @@ function TickRuler({ min, max, marks, unit = '', digits = 0 }: { min: number; ma
   const sorted = [...marks].sort((a, b) => a.v - b.v).map((m, i) => ({ ...m, row: i % 3 }))
   return (
     <div className="relative h-14 -mt-1" aria-hidden>
-      {sorted.map(m => {
+      {sorted.map((m, mi) => {
         const pct = pctOf(m.v)
         const left = `calc(${(pct * 100).toFixed(2)}% + ${((0.5 - pct) * 16).toFixed(1)}px)` // 손잡이 중심에 맞춤
         return (
-          <div key={m.k} className="absolute top-0 flex flex-col items-center -translate-x-1/2" style={{ left }}>
+          <div key={`${m.k}-${mi}`} className="absolute top-0 flex flex-col items-center -translate-x-1/2" style={{ left }}>
             <div className={`w-px ${m.c.split(' ')[0]}`} style={{ height: 6 + m.row * 14 }} />
             <span className={`text-[10px] leading-none whitespace-nowrap tabular-nums ${m.c.split(' ').slice(1).join(' ')}`}>
               {m.short} {m.v.toFixed(digits)}{unit}
@@ -7276,8 +7277,8 @@ function GrowthBar({ g, setG, marks, note }: { g: number; setG: (v: number) => v
       <input type="range" min={lo} max={hi} step={0.5} value={g} onChange={e => setG(Number(e.target.value))} className="w-full accent-blue-600" />
       <TickRuler min={lo} max={hi} marks={marks} unit="%" digits={1} />
       <div className="flex flex-wrap gap-1">
-        {marks.map(m => (
-          <button key={m.k} type="button" onClick={() => setG(snap(m.v))}
+        {marks.map((m, mi) => (
+          <button key={`${m.k}-${mi}`} type="button" onClick={() => setG(snap(m.v))}
             className={`text-[11px] px-1.5 py-0.5 rounded border tabular-nums ${Math.abs(snap(m.v) - g) < 0.01 ? 'border-blue-600 bg-blue-50 dark:bg-blue-900/20' : 'border-gray-200 dark:border-gray-700'} ${m.c.split(' ').slice(1).join(' ')}`}>
             {m.k} {m.v.toFixed(1)}%
           </button>
@@ -11382,7 +11383,6 @@ function AutoInsight({ stockKey, data, past }: { stockKey: string; data: StockDa
 // ── 탭(종목 묶음): 엄선 · S&P 500 · 나스닥100 · 중형주 · 러셀2000 · 나스닥 상장 · 기타 ──
 // 종목별 심층 리포트(긴 글) — 종목 분석 화면 안에 함께 보여 준다
 const REPORTS: Record<string, () => ReactNode> = {
-  COCO: () => <CocoReport />,
   AMZN: () => <BigReport d={AMZN_REPORT} />,
   GOOGL: () => <BigReport d={GOOGL_REPORT} />,
   MSFT: () => <BigReport d={MSFT_REPORT} />,
