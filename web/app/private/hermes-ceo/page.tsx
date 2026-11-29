@@ -1012,10 +1012,10 @@ const ERAS: Era[] = [
         date: "2025년 7월 30일(같은 날, 퓌에시 지분)", kind: "실적 발표 기자회견", outlet: "2025년 상반기 실적 발표장 — AFP",
         ctx: "창업자 증손자 니콜라 퓌에시(82세)가 물려받은 에르메스 주식 600만 주(지분 5.76%, 약 145억 유로)가 사라졌다며 옛 자산관리인을 고소했다. 일주일 전 그 자산관리인이 스스로 목숨을 끊었다는 보도가 나왔다. LVMH가 몰래 지분을 모을 때 이 주식이 팔렸는지가 풀리지 않은 의문이다.",
         why: "실적 발표장 옆에서 기자들이 퓌에시 사건을 물었다.",
-        said: ["자산관리인의 죽음을 \"비극\"이라 부르며 슬프고 안타깝다고 했다.", "퓌에시가 오래전에 주식을 갖고 있지 않다고 확신해 왔고, 그래서 회사가 법적 조치를 했다고 했다.", "그 주식을 되찾을 수 있다고는 보지 않는다고 했다."],
+        said: ["자산관리인의 죽음을 \"비극\"이라 부르며 슬프고 안타깝다고 했다.", "퓌에시가 오래전에 주식을 갖고 있지 않다고 확신해 왔고, 그래서 회사가 법적 조치를 했다고 했다.", "그 주식을 되찾을 수 있다고는 보지 않는다고 했다.", "(뒷이야기) 그 뒤 퓌에시가 옛 자산관리인을 민사로도 걸었고, 이 소송이 베르나르 아르노의 지주회사(아가슈·피낭시에르 아가슈)까지 겨냥한 사실이 리베라시옹 보도로 드러났다. 르 카나르 앙셰네는 아르노가 2008년 이 자산관리인을 통해 에르메스 지분 4.8%를 사들였다고 보도했다. LVMH 회장은 주식을 빼돌린 적이 없다고 밝혔다. 경제 방송 BFM은 \"평소 그렇게 조용한\" 악셀 뒤마가 이례적으로 입을 연 장면으로 이 발언을 다시 소개했다."],
         q: [{ en: "I have long been convinced that Mr Puech no longer has his shares, and this is the reason why we have taken legal action.", ko: "퓌에시 씨가 더는 주식을 갖고 있지 않다고 오래전부터 확신했다. 그래서 법적 조치를 했다." }, { en: "I do not believe that these shares are recoverable.", ko: "그 주식을 되찾을 수 있다고 보지 않는다." }],
-        src: [{ label: "FashionUnited·AFP(2025-07-30)", url: "https://fashionunited.com/news/people/hermes-ceos-long-held-conviction-regarding-missing-shares-of-an-heir/2025073067413" }],
-        note: "FashionUnited에 실린 AFP 기사 원문에서 확인했다.",
+        src: [{ label: "FashionUnited·AFP(2025-07-30)", url: "https://fashionunited.com/news/people/hermes-ceos-long-held-conviction-regarding-missing-shares-of-an-heir/2025073067413" }, { label: "BFM Business — 뒷이야기(유튜브)", url: "https://www.youtube.com/watch?v=XO_6RIFGXjs" }],
+        note: "FashionUnited에 실린 AFP 기사 원문에서 확인했다. 뒷이야기는 BFM Business 영상 자막(사용자 제공)으로 확인했고, 그 안의 아르노 관련 내용은 언론 보도를 옮긴 것이다(보도).",
       },
       {
         date: '2026년 2월 12일', kind: '실적 발표 기자회견', outlet: '2025년 연간 실적 발표(AFP 등)',
