@@ -28,7 +28,8 @@ type Letter = {
   q?: Q               // 짧은 원문 인용
   url: string
 }
-type Era = { id: string; name: string; years: string; who: string; intro: string[]; items: Item[]; letters?: Letter[]; lettersNote?: string; undated?: { t: string; src: Src }[] }
+type Video = { date: string; title: string; channel: string; what: string; url: string; note?: string }
+type Era = { id: string; name: string; years: string; who: string; intro: string[]; items: Item[]; videos?: Video[]; letters?: Letter[]; lettersNote?: string; undated?: { t: string; src: Src }[] }
 
 const ERAS: Era[] = [
   {
@@ -212,6 +213,13 @@ const ERAS: Era[] = [
         note: 'WWD 원문에서 직접 확인했다. 장루이 뒤마는 2010년 5월 1일 72세로 세상을 떠났다.',
       },
     ],
+    videos: [
+      { date: "1987년 7월 13일", title: "창립 150주년 — 피에르베니트 직원 잔치", channel: "프랑스 레지옹 3 리옹(INA)", what: "창립 150년을 맞아 실크 스카프 공방(아르노사비) 직원들을 초대한 잔치. 장루이 뒤마가 직접 행사를 이끄는 모습이 나온다.", url: "https://mediaclip.ina.fr/en/lyc8707131036-the-150th-anniversary-of-the-maison-hermes-celebrated-in-pierre-benite.html", note: "INA(프랑스 국립 방송 아카이브) 목록에서 날짜·내용을 확인했다. 영상은 유료 열람." },
+      { date: "1988년 10월 27일", title: "「에르메스 모드」", channel: "프랑스 레지옹 3(INA)", what: "에르메스 옷 소개 방송 속 인터뷰. 검색 요약으로는 \"유명함과 평판의 차이\"를 켈리·볼리드 백을 예로 설명했다(보도).", url: "https://mediaclip.ina.fr/fr/cac89012714-mode-hermes.html", note: "INA(프랑스 국립 방송 아카이브) 목록에서 날짜·내용을 확인했다. 영상은 유료 열람. 발언 내용은 검색 요약." },
+      { date: "1989년 4월 23일(추정)", title: "「1989 Jean-Louis DUMAS」 — 명품 주제 강연", channel: "시테 드 라 레위시트(CitedelaReussite)", what: "프랑스 경영 토론 행사 「성공의 도시」에서 명품을 주제로 한 강연.", url: "https://www.youtube.com/watch?v=UH2VSA_345Q", note: "유튜브에서 제목·채널을 확인했다. 날짜는 검색 요약에 나온 것이다(추정)." },
+      { date: "1993년 11월 18일", title: "「에르메스 카레(스카프) 순회전」 생방송 출연 1·2부", channel: "프랑스 3 스트라스부르 알자스(INA)", what: "스트라스부르 상공회의소 전시 현장 생방송. 실크 스카프 제작 과정을 보며 \"90cm 정사각형 안에 그림을 담기가 쉽지 않다\"고 했고, 2부에서 그림 작가들이 한 주제를 오래 공부한 뒤 그린다며 \"우리는 매번 이야기를 한다\"고 했다. 손님들은 보통 스카프 이름을 기억하지 못한다는 말도 했다.", url: "https://mediaclip.ina.fr/fr/r21069827-jean-louis-dumas-a-propos-des-carres-hermes-nous-racontons-a-chaque-fois-une-histoire-2-2.html", note: "INA(프랑스 국립 방송 아카이브) 목록에서 날짜·내용을 확인했다. 영상은 유료 열람." },
+      { date: "1997년 2월 15일", title: "「에르메스의 마법의 묘약은 마구간이다」", channel: "프랑스 3 렌(INA)", what: "파리 에밀 에르메스 박물관에서 찍은 인터뷰. \"에르메스의 마법의 묘약은 마구간이다. 마구간 가까이 있는 것엔 모두 우아함이 묻어 있다\", \"말은 좋은 냄새와 좋은 생각을 불러온다… 말이 재능을 낳았다\"고 했다.", url: "https://mediaclip.ina.fr/en/r21071847-jean-louis-dumas-ceo-of-hermes-the-magic-potion-of-hermes-is-the-stable.html", note: "INA(프랑스 국립 방송 아카이브) 목록에서 날짜·내용을 확인했다. 영상은 유료 열람." },
+    ],
     lettersNote: '장루이 뒤마 시절(1978~2006년)의 연차보고서는 에르메스 공식 투자자 사이트에서 찾지 못했다(공개된 가장 오래된 보고서가 2010년판이다).',
     undated: [
       { t: '"우리는 이미지 정책이 아니라 제품 정책을 갖고 있다(We don\'t have a policy of image, we have a policy of product)." — 가장 많이 인용되는 말이지만 어느 인터뷰인지 확인하지 못했다.', src: { label: 'Martin Roll — 에르메스 전략 글', url: 'https://martinroll.com/resources/articles/strategy/hermes-the-strategy-behind-the-global-luxury-success/' } },
@@ -354,6 +362,15 @@ const ERAS: Era[] = [
         note: "검색으로 확인한 보도다(원문 사이트가 이 환경에서 막혀 있어 직접 읽지 못함).",
       },
       {
+        date: "2012년 3월 22일(WWD 3월 22일자)", kind: "실적 발표 설명회", outlet: "2011년 연간 실적 — 파리 본사, WWD",
+        ctx: "2011년 영업이익률이 31.2%로 1993년 상장 뒤 가장 높았다. LVMH가 지분을 계속 늘리며 가문과 맞서던 때다. 매장들은 팔 물건이 모자란다고 호소했다.",
+        why: "분석가·기자 모임에서 특별 배당과 이익률, 올해 전망을 설명했다.",
+        said: ["주주들에게 \"성의를 보일 때가 됐다\"며 특별 배당을 냈다고 했다.", "31.2% 이익률을 두고 \"영업이익률이 아니라 예외적인 이익률\"이라고 농담하며, 올해는 2010~2011년 사이로 내려올 것이라고 했다.", "올해 첫 몇 달 동안 세계 어디서도 판매가 꺾인 곳은 없었다고 했다.", "기존 사업만으로도 자체 성장 여력이 크다며, 매장에 물건을 채워 주는 게 먼저이고 채우지도 못할 매장을 여는 건 \"나쁜 투자\"라고 했다."],
+        q: [{ en: "We thought the time had come to make a gesture towards our shareholders.", ko: "주주들에게 성의를 보일 때가 됐다고 생각했다." }, { en: "It's not an operating margin, it's an exceptional margin.", ko: "이건 영업이익률이 아니라 예외적인 이익률이다." }, { en: "There is no point opening stores if you can't supply them. It's a bad investment.", ko: "물건을 채우지 못할 매장을 여는 건 의미가 없다. 나쁜 투자다." }],
+        src: [{ label: "WWD 원문(2012-03-22)", url: "https://wwd.com/business-news/business-features/herms-net-profits-up-41-percent-in-2011-5817320/" }],
+        note: "WWD 원문에서 직접 확인했다.",
+      },
+      {
         date: "2012년 5월 3일", kind: "신문 인터뷰", outlet: "WWD — 1분기 매출 발표",
         ctx: "1분기 매출 +22%. 인터넷의 가짜 에르메스 판매가 문제였다.",
         why: "실적과 위조품 대응을 설명.",
@@ -387,6 +404,15 @@ const ERAS: Era[] = [
         said: ["소비자 수요가 줄어든 것을 보지 못했다고 했다. 가죽 제품 수요가 공방 생산량을 넘어서, 늘어난 매출은 생산 능력이 늘어난 만큼일 뿐이라고 했다."],
         q: [{ en: "We haven't noticed any erosion of consumer demand.", ko: "소비자 수요가 줄어든 것을 보지 못했다." }],
         src: [{ label: "WWD 원문(2012-07-19)", url: "https://wwd.com/business-news/financial/herms-sales-jump-219-in-q2-6094303/" }],
+        note: "WWD 원문에서 직접 확인했다.",
+      },
+      {
+        date: "2013년 3월 20일(WWD 3월 21일자)", kind: "실적 발표 설명회", outlet: "2012년 연간 실적 — WWD",
+        ctx: "2012년 순이익이 24.6% 늘어 7억 4,000만 유로였다. LVMH는 에르메스 지분 22.6%를 갖고 있었다. 유럽 재정 위기가 끝나지 않았다.",
+        why: "연간 실적 발표 자리에서 올해 전망을 물었다.",
+        said: ["연초부터 판매 흐름은 \"계속 좋다\"고 했다.", "그래도 올해 사업에 영향을 줄 수 있는 예측 못 할 일이 너무 많다며 신중한 태도를 지켰다.", "LVMH가 지분을 줄이기를 여전히 바란다는 뜻을 내비쳤다(WWD 요약)."],
+        q: [{ en: "I continue to be prudent. There are too many unpredictable factors that could impact the business this year.", ko: "나는 계속 신중하다. 올해 사업에 영향을 줄 수 있는 예측 못 할 요인이 너무 많다." }],
+        src: [{ label: "WWD 원문(2013-03-21)", url: "https://wwd.com/fashion-news/designer-luxury/herms-fy-net-leaps-246-6859202/" }],
         note: "WWD 원문에서 직접 확인했다.",
       },
       {
@@ -457,6 +483,9 @@ const ERAS: Era[] = [
         src: [{ label: '글로브 앤 메일 원문', url: 'https://www.theglobeandmail.com/report-on-business/careers/careers-leadership/hermes-patrick-thomas-a-high-fashion-balancing-act/article15574314/' }],
         note: '원문에서 직접 확인했다.',
       },
+    ],
+    videos: [
+      { date: "2023년 5월 19일(퇴임 뒤)", title: "「Talk 13: Luxury as Excellence with Patrick Thomas」", channel: "MycoWorks LIFE 팟캐스트(유튜브 동시 공개)", what: "균사체 가죽 회사 마이코웍스 이사로서 한 대담(약 26분). 에르메스 경영자가 된 과정, \"럭셔리와 탁월함은 같지 않다\"는 생각, 지속 가능성과 대체 소재, 70년 된 에르메스 안장 일화를 이야기했다.", url: "https://www.youtube.com/watch?v=5TR21VeTWp4", note: "팟캐스트 목록에서 공개일(2023-05-19)과 목차를 확인했다(검색)." },
     ],
     letters: [
       { year: '2010년', pub: '2011년 봄', title: '"들려줄 이야기들(Tales to be told)"', by: '파트리크 토마·베르트랑 퓌에슈(감독이사회 의장)', ctx: '그해 10월 LVMH의 몰래 지분 매입이 드러났다. 보고서가 나오기 직전(2011년 3월 11일) 일본 대지진이 일어났다.', gist: ['2009년이 신중한 해였다면 2010년은 각 사업과 매장에 마음껏 표현할 자유를 준 해였다고 했다. 홈 컬렉션, 업사이클링 공방 "프티 아쉬", 중국 회사 샹샤를 새로 시작했다.', '"에르메스 역사상 가장 좋은 해"였다며, 좋은 실적이 **독립을 지키는 가장 좋은 보증**이라고 했다. LVMH를 이름으로 부르지 않고 "자본 구조의 움직임"에 맞서 가문이 회사를 계속 이끌 뜻을 다시 밝혔다고 적었다.', '별도 글로 일본 대지진 피해자를 위로하고 일본 시장에 대한 장기 약속을 재확인했다.'], q: { en: 'the finest year in Hermès\' history so far … the best possible guarantee of our independence', ko: '에르메스 역사상 가장 좋은 해 … 우리 독립의 가장 확실한 보증' }, url: 'https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-06/hermes_2010_rapportannuel_en.pdf' },
@@ -529,6 +558,15 @@ const ERAS: Era[] = [
         said: ['에르메스는 팔 물건이 아니며 독립을 지키기 위해 싸우겠다고 했다.'],
         q: [{ en: 'Hermès is not for sale, and we are going to fight to stay independent.', ko: '에르메스는 팔지 않는다. 독립을 지키기 위해 싸울 것이다.' }],
         src: [{ label: '포브스 원문', url: 'https://www.forbes.com/sites/susanadams/2014/08/20/inside-hermes-luxury-secret-empire/' }],
+      },
+      {
+        date: "2014년 9월 12일(WWD 9월 12일자)", kind: "매장 개장 발언", outlet: "상하이 메종 개장 — WWD",
+        ctx: "중국 정부의 반부패·선물 단속으로 중국 명품 시장이 식던 때다. 상하이 화이하이루의 1920년대 보호 건물을 6년 동안 고쳐 세계 다섯 번째 \"메종\"(대형 단독 건물 매장)을 열었다.",
+        why: "개장 행사에서 중국 시장 둔화에 대한 질문을 받았다.",
+        said: ["선물용 수요에 덜 기대기 때문에 중국에서 여전히 잘 되고 있다고 했다. 자기가 쓰려고 사는 사람이 늘고 있다고 봤다.", "중국 소비자가 명품이 무엇인지 알고 세련돼지고 있다고 했다.", "2008년 금융위기 한가운데 연 뉴욕 매디슨 애비뉴 메종도 결국 잘 됐다는 예를 들었다."],
+        q: [{ en: "We are very, very confident about the Chinese market … we are seeing many people now buying for themselves, there is also a refinement, a knowledge of what is luxury.", ko: "우리는 중국 시장을 아주, 아주 믿는다. 이제 자기를 위해 사는 사람이 많이 보이고, 세련됨과 명품에 대한 안목도 생겼다." }],
+        src: [{ label: "WWD 원문(2014-09-12)", url: "https://wwd.com/fashion-news/fashion-scoops/feature/herms-maison-opens-in-shanghai-7904507-1052711/" }],
+        note: "WWD 원문에서 직접 확인했다.",
       },
       {
         date: '2014년(보도)', kind: '잡지 인터뷰', outlet: '홍콩 「사우스차이나모닝포스트」 스타일',
@@ -630,6 +668,15 @@ const ERAS: Era[] = [
         note: '원문에서 직접 확인했다.',
       },
       {
+        date: "2018년 4월 10일", kind: "공식 발표문", outlet: "알랑 가죽 공방 개장 — FashionUnited",
+        ctx: "에르메스는 핸드백 대기 줄이 길어 가죽 공방을 계속 늘리고 있었다. 프랑스 동부 알랑 지역에 새 공방을 열고, 2023년까지 세 곳에 장인 최대 780명을 두기로 했다.",
+        why: "새 공방 개장을 알리는 회사 발표문에 실린 말.",
+        said: ["새 공방은 수작업 생산과 프랑스 일자리에 대한 회사의 의지를 보여 준다고 했다.", "장인들의 재능, 기술의 매력, 가죽 제품 디자인의 성공을 보여 준다고 했다."],
+        q: [{ en: "The opening of the Manufacture de l'Allan demonstrates our dedication to artisanal production and the creation of jobs in France.", ko: "알랑 공방 개장은 수작업 생산과 프랑스 일자리 창출에 대한 우리의 헌신을 보여 준다." }],
+        src: [{ label: "FashionUnited(2018-04-10)", url: "https://fashionunited.com/news/business/hermes-strengthens-in-house-leather-production-with-new-workshop-opening-in-france/2018041020606" }],
+        note: "FashionUnited 원문에서 확인했다(회사 발표문 인용).",
+      },
+      {
         date: "2018년 5월(보도)", kind: "인터뷰", outlet: "「비즈니스 오브 패션」 — 샌프란시스코만 지역 확장",
         ctx: "미국 서부에 매장을 늘리던 때.",
         why: "미국 확장의 의미를 묻는 인터뷰.",
@@ -654,6 +701,15 @@ const ERAS: Era[] = [
         q: [{ en: "We only present products online that we have in stock to sell.", ko: "온라인에는 팔 재고가 있는 물건만 올린다." }, { en: "There is clearly a decrease in the age of our Chinese clientele — it was already our youngest clientele.", ko: "중국 고객 나이가 분명히 내려가고 있다 — 원래도 가장 젊은 고객층이었다." }],
         src: [{ label: "WWD 원문(2018-09-12)", url: "https://wwd.com/business-news/financial/feature/hermes-profit-rises-h1-asian-consumers-1202806567/" }],
         note: "WWD 원문에서 직접 확인했다.",
+      },
+      {
+        date: "2019년 3월 20일(수)", kind: "실적 발표 자리", outlet: "2018년 연간 실적 — FashionUnited 보도",
+        ctx: "에르메스가 향수 말고는 화장품을 해 본 적이 없던 때, 2020년 립스틱부터 뷰티 사업을 시작하겠다고 밝혔다. 이미 큰 회사들이 꽉 잡은 시장이었다.",
+        why: "새 사업(뷰티)에 뛰어드는 위험을 묻는 질문에 답했다.",
+        said: ["새 사업이라 위험이 따르니 처음엔 주로 자기 매장에서, 좁게 팔며 배우겠다고 했다.", "강한 회사가 이미 가득한 큰 시장이라 겸손하고 조심스럽게 자리를 찾겠다고 했다.", "2018년 4월 르몽드 인터뷰에서는 길게 보면 향수·화장품·생활용품 세 분야에 모두 있어야 유통 기반이 생긴다고 말했다."],
+        q: [{ en: "We are trying to do it humbly and cautiously, because it's a big market that's already full of strong players, and therefore we have to find our place in it.", ko: "겸손하고 조심스럽게 하려 한다. 이미 강한 회사들로 가득한 큰 시장이라 우리 자리를 찾아야 하기 때문이다." }],
+        src: [{ label: "FashionUnited(2019-03-22)", url: "https://fashionunited.com/news/fashion/hermes-confirms-launch-of-cosmetics-skincare-and-personal-care-products/2019032226873" }],
+        note: "FashionUnited 원문에서 확인했다. \"수요일\"에 한 말이라고 적혀 있어 실적 발표일(3월 20일)로 봤다(추정).",
       },
       {
         date: "2019년 6월 4일", kind: "주주총회 뒤 인터뷰", outlet: "에르메스 주주총회 — WWD",
@@ -789,6 +845,14 @@ const ERAS: Era[] = [
         note: "WWD 원문에서 직접 확인했다.",
       },
       {
+        date: "2023년 2월 17일(같은 날, 직원 보너스)", kind: "실적 발표 자리", outlet: "2022년 연간 실적 — FashionUnited·르몽드 보도",
+        ctx: "매출이 20% 넘게 늘어 116억 유로로 사상 최대 이익을 냈다. 배당도 크게 올렸다.",
+        why: "\"가치 나눔\" 원칙에 따라 직원 몫을 발표했다.",
+        said: ["전 세계 직원 1만 9,700명 모두에게 이달 말 특별 보너스 4,000유로를 준다고 밝혔다.", "앞서 프랑스 직원 임금을 6% 올렸고, 2022년 1월과 7월에 월 100유로씩 올렸다(르몽드 보도)."],
+        src: [{ label: "FashionUnited(2023-02-20)", url: "https://fashionunited.com/news/business/sharing-is-caring-hermes-pays-all-employees-4-000-bonus/2023022052379" }],
+        note: "FashionUnited 원문에서 확인했다(직접 인용문은 없음).",
+      },
+      {
         date: "2023년 4월 20일", kind: "주주총회 발언", outlet: "에르메스 주주총회 — WWD",
         ctx: "중국이 봉쇄를 풀고 미국도 좋았다. 주주들은 공방 견학을 원했다.",
         why: "주주 질문에 답했다.",
@@ -867,6 +931,15 @@ const ERAS: Era[] = [
         note: "Fortune·WWD 원문에서 확인했다.",
       },
       {
+        date: "2025년 7월 30일(같은 날, 퓌에시 지분)", kind: "실적 발표 기자회견", outlet: "2025년 상반기 실적 발표장 — AFP",
+        ctx: "창업자 증손자 니콜라 퓌에시(82세)가 물려받은 에르메스 주식 600만 주(지분 5.76%, 약 145억 유로)가 사라졌다며 옛 자산관리인을 고소했다. 일주일 전 그 자산관리인이 스스로 목숨을 끊었다는 보도가 나왔다. LVMH가 몰래 지분을 모을 때 이 주식이 팔렸는지가 풀리지 않은 의문이다.",
+        why: "실적 발표장 옆에서 기자들이 퓌에시 사건을 물었다.",
+        said: ["자산관리인의 죽음을 \"비극\"이라 부르며 슬프고 안타깝다고 했다.", "퓌에시가 오래전에 주식을 갖고 있지 않다고 확신해 왔고, 그래서 회사가 법적 조치를 했다고 했다.", "그 주식을 되찾을 수 있다고는 보지 않는다고 했다."],
+        q: [{ en: "I have long been convinced that Mr Puech no longer has his shares, and this is the reason why we have taken legal action.", ko: "퓌에시 씨가 더는 주식을 갖고 있지 않다고 오래전부터 확신했다. 그래서 법적 조치를 했다." }, { en: "I do not believe that these shares are recoverable.", ko: "그 주식을 되찾을 수 있다고 보지 않는다." }],
+        src: [{ label: "FashionUnited·AFP(2025-07-30)", url: "https://fashionunited.com/news/people/hermes-ceos-long-held-conviction-regarding-missing-shares-of-an-heir/2025073067413" }],
+        note: "FashionUnited에 실린 AFP 기사 원문에서 확인했다.",
+      },
+      {
         date: '2026년 2월 12일', kind: '실적 발표 기자회견', outlet: '2025년 연간 실적 발표(AFP 등)',
         ctx: '미국 법무부가 공개한 제프리 엡스타인 문서에 악셀 뒤마의 사진과 비서실 이메일이 나왔다. 실적은 매출 160억 유로(+9%, 환율 제외)를 넘었지만 중국 성장은 느려졌다.',
         why: '엡스타인과의 관계, 중국 시장에 대한 질문에 답했다.',
@@ -938,6 +1011,14 @@ const ERAS: Era[] = [
         note: 'The Impression 원문에서 확인했다.',
       },
     ],
+    videos: [
+      { date: "2014년 3월(추정)", title: "「Interview : Axel Dumas, CEO Hermès」", channel: "Brigitte Cendre", what: "2013년 사상 최대 실적 직후, 단독 경영자가 된 지 한 달쯤 됐을 때 에르메스 전략을 설명한 인터뷰.", url: "https://www.youtube.com/watch?v=wU50ujPJr88", note: "유튜브에서 제목·채널을 확인했다. 날짜는 \"2013년 실적 직후\"라는 설명으로 추정했다." },
+      { date: "2018년 6월 18일", title: "「Hermes CEO: Great demand for luxury buying long term」 외 1편", channel: "CNBC 「스쿼크 박스 유럽」", what: "CNBC 샬럿 리드와의 인터뷰. 명품 업계가 잘 되는 회사와 못 되는 회사로 \"양극화\"됐다고 했고(2주 전 주주총회에서 한 말과 같은 줄기), 같은 날 다른 영상에서는 손님들이 매장·온라인을 끊김 없이 오가길 원한다고 했다.", url: "https://www.youtube.com/watch?v=yvVMMNZeb6U", note: "CNBC 영상 목록 주소(2018/06/18)로 날짜를 확인했다." },
+      { date: "2019년 1월 29일", title: "「Axel Dumas, CEO of Hermès, at Les Mardis de l'ESSEC」", channel: "레 마르디 드 레섹(ESSEC 경영대학원)", what: "프랑스 경영대학원 ESSEC 학생 강연·질의응답.", url: "https://www.youtube.com/watch?v=Htlh8IpER5g", note: "유튜브에서 제목·채널을 확인했다. 날짜는 영상 설명에 적힌 날짜다(검색)." },
+      { date: "2022년(추정)", title: "「Hermes exec chair lauds best year after 185 years of operating」", channel: "CNBC International", what: "창립 185년(1837+185=2022)에 낸 사상 최고 실적을 두고, 인구 구성 변화가 명품의 앞날을 어떻게 바꿀지 이야기했다. 2021년 연간 실적 발표(2022년 2월) 무렵으로 보인다.", url: "https://www.youtube.com/watch?v=dy0u_LX7NeA", note: "유튜브에서 제목·채널을 확인했다. 날짜는 제목의 \"185년\"으로 추정했다." },
+      { date: "2022년(추정)", title: "「Valeurs de notre temps, valeur du temps」(우리 시대의 가치, 시간의 가치)", channel: "시테 드 라 레위시트(CDLR22)", what: "프랑스 경영 토론 행사 「성공의 도시」 2022년 대담. 르푸앵 편집장 에티엔 제르넬이 사회를 봤다.", url: "https://www.youtube.com/watch?v=0zDIuVOLOhw", note: "유튜브에서 제목·채널을 확인했다. 날짜는 제목의 \"CDLR22\"로 추정했다." },
+      { date: "2024년 10월 10일", title: "「Innover sans renoncer à l'indépendance d'une maison familiale」(가족 회사의 독립을 버리지 않고 혁신하기)", channel: "Bpifrance 「BIG 2024」, 파리 아코르 아레나", what: "프랑스 공공투자은행 Bpifrance가 연 기업인 대회 연사로 나섰다. 가족 회사의 독립과 혁신을 주제로 이야기했다.", url: "https://www.youtube.com/watch?v=Wde63p18KLc", note: "행사 연사 명단에서 날짜를 확인했다(검색)." },
+    ],
     letters: [
       { year: '2013년', pub: '2014년 봄', title: '"돛에 바람을"', by: '악셀 뒤마(첫 편지)·에밀 에르메스 SARL', ctx: '6월 공동 경영자가 됐고 2014년 2월 단독 경영자가 됐다. LVMH 문제가 아직 법정에 있었다.', gist: ['"가우데아무스(기뻐하자)!"로 시작해, 에르메스를 고속도로가 아니라 자연의 길을 따라가는 마차에 비유했다. 가끔 느려지고 길이 험해도 옳은 방향(그리고 상식)으로 간다는 것.', '우아함은 지배하려 하면 손가락 사이로 빠져나간다며, 고객이 그것을 알아봐 준 덕에 2013년이 성공했다고 했다.'], q: { en: 'Try to dominate her and she will slip between your fingers.', ko: '(우아함을) 지배하려 하면 손가락 사이로 빠져나간다.' }, url: 'https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-06/hermes_2013_rapportannuel_en.pdf' },
       { year: '2014년', pub: '2015년 봄', title: '"활기차고 명랑하고 가벼운 마음으로"', by: '악셀 뒤마·에밀 에르메스 SARL', ctx: '9월 LVMH 사건이 끝났다(지분을 LVMH 주주들에게 나눠 줌). 아시아·미국 실적이 좋았다.', gist: ['본점 옥상의 스카프를 든 기수 동상에 빗대 한 해를 "활기차고 명랑하고 가벼운 마음"이었다고 했다.', '창작은 가볍게 해도 재무와 실적은 튼튼해야 한다며, 좋은 실적은 몸의 비타민과 같다고 했다. 해외 확장은 "빠르되 지나치지 않게(알레그로 마 논 트로포)".', '가장 큰 기쁨은 해마다 프랑스에서 제조 일자리를 만드는 것이라고 했다.'], q: { en: 'Much like vitamins for the body, good results fortify the business.', ko: '몸의 비타민처럼, 좋은 실적은 회사를 튼튼하게 한다.' }, url: 'https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-06/hermes_2014_rapportannuel_en.pdf' },
@@ -974,6 +1055,7 @@ export default async function HermesCeoPage() {
   if (!auth || auth.value !== process.env.PRIVATE_PASSWORD) redirect('/private/login')
 
   const letters = ERAS.reduce((s, e) => s + (e.letters?.length ?? 0), 0)
+  const videos = ERAS.reduce((s, e) => s + (e.videos?.length ?? 0), 0)
   const count = ERAS.reduce((s, e) => s + e.items.filter(i => !i.kind.includes('아님') && !i.kind.includes('일화') && !i.kind.includes('이양')).length, 0)
 
   return (
@@ -983,7 +1065,7 @@ export default async function HermesCeoPage() {
           <Link href="/private/sp500?s=RMS" className="text-xs text-gray-500 hover:underline">← 에르메스 분석</Link>
           <h1 className="text-xl font-bold text-gray-900 dark:text-white">에르메스 역대 경영자 인터뷰 모음 (1837~2026)</h1>
           <p className="text-sm leading-relaxed text-gray-600 dark:text-gray-300">
-            6대에 걸친 에르메스 경영자들이 신문·잡지·방송·기자회견·주주총회에서 한 말을 날짜순으로 모았다. 인터뷰마다 <b>그때 상황</b>, <b>왜 그 자리에서 말했나</b>, <b>무슨 말을 했나</b>를 적고, 핵심 문장은 원문과 함께 옮겼다. 해마다 연차보고서에 실린 경영자 편지도 함께 넣었다. 지금 확인한 기록은 언론·공개 발언 {count}건, 연차보고서·주주 서한 {letters}통이다.
+            6대에 걸친 에르메스 경영자들이 신문·잡지·방송·기자회견·주주총회에서 한 말을 날짜순으로 모았다. 인터뷰마다 <b>그때 상황</b>, <b>왜 그 자리에서 말했나</b>, <b>무슨 말을 했나</b>를 적고, 핵심 문장은 원문과 함께 옮겼다. 해마다 연차보고서에 실린 경영자 편지도 함께 넣었다. 지금 확인한 기록은 언론·공개 발언 {count}건, 연차보고서·주주 서한 {letters}통, 영상 {videos}편이다.
           </p>
           <p className="text-xs leading-relaxed text-gray-500 dark:text-gray-400">
             읽는 법: 건마다 &ldquo;확인 수준&rdquo;을 적었다. <b>원문에서 직접 확인</b>한 것(WWD·르 피가로·AFP·글로브 앤 메일·더 내셔널·포천·차이나데일리·공식 발표문 등)과, 원문이 유료이거나 막혀 있어(FT·WSJ·포브스·SCMP) 다른 매체의 인용으로만 확인한 것<b>(보도)</b>을 구분했다. 날짜가 자료마다 다르면 그 사실을 함께 적었다. 창업 가문과 로베르 뒤마 시대(1837~1978)는 언론 인터뷰 기록을 찾지 못해 회사 역사만 짧게 적었다.
@@ -1049,6 +1131,27 @@ export default async function HermesCeoPage() {
               </ol>
             )}
 
+            {e.videos && e.videos.length > 0 && (
+              <details className="rounded-xl border border-sky-200 dark:border-sky-900/60 bg-sky-50/50 dark:bg-sky-950/20 p-3.5" open>
+                <summary className="cursor-pointer text-sm font-semibold text-gray-900 dark:text-white">영상으로 남은 인터뷰·강연 {e.videos.length}편</summary>
+                <p className="text-[11px] text-gray-500 dark:text-gray-400 mt-1">방송 아카이브(INA)와 유튜브에 남은 영상이다. 영상 속 말을 받아 적지는 못해서, 목록·설명에 나온 내용과 날짜만 옮겼다.</p>
+                <ol className="mt-3 space-y-2">
+                  {e.videos.map((v, i) => (
+                    <li key={i} className="rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800 p-3 space-y-1">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-sm font-semibold text-gray-900 dark:text-white">{v.date}</span>
+                        <span className="text-[10px] font-medium px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-200">영상</span>
+                        <span className="text-xs text-gray-500 dark:text-gray-400">{v.channel}</span>
+                      </div>
+                      <p className="text-xs font-medium text-gray-800 dark:text-gray-100">{v.title}</p>
+                      <p className="text-xs leading-relaxed text-gray-600 dark:text-gray-300">{v.what}</p>
+                      {v.note && <p className="text-[11px] text-amber-700 dark:text-amber-300">확인 수준: {v.note}</p>}
+                      <a href={v.url} target="_blank" rel="noopener noreferrer" className="text-[11px] text-blue-500 dark:text-blue-400 hover:underline">영상 보기 ↗</a>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            )}
             {e.letters && e.letters.length > 0 && (
               <details className="rounded-xl border border-violet-200 dark:border-violet-900/60 bg-violet-50/50 dark:bg-violet-950/20 p-3.5" open>
                 <summary className="cursor-pointer text-sm font-semibold text-gray-900 dark:text-white">연차보고서·주주 서한 — 해마다 쓴 경영자 편지 {e.letters.length}통</summary>
