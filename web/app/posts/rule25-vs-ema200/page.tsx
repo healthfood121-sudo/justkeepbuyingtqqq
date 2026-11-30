@@ -151,6 +151,7 @@ export default function Rule25VsEma200Page() {
 
         <P>
           연도별·전략별 매매 기록 전체는 <Link href="/posts/rule25-vs-ema200/data" className="text-blue-600 dark:text-blue-400 underline">데이터 페이지</Link>에 있다.
+          하락장을 달력 대신 고점·바닥으로 하나씩 떼어 본 비교는 <Link href="/posts/rule25-vs-ema200-episodes" className="text-blue-600 dark:text-blue-400 underline">하락장 21번을 하나씩</Link>에 있다.
           25% 룰의 기준값을 바꿔 본 검증은 <Link href="/posts/rule25-sensitivity" className="text-blue-600 dark:text-blue-400 underline">25% 룰, 왜 하필 25%인가</Link>에 있다.
         </P>
       </main>
