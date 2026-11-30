@@ -89,7 +89,7 @@ export default function HomePage() {
                         뉴스를 보지 말고 방법론을 지켜라 →
                       </Link>
                       <Link href="/posts/market-history" className="block text-xs text-blue-500 dark:text-blue-400 hover:underline">
-                        조정장 역사서 — 1871년부터 481개 하락 사건 →
+                        조정장 역사서 — 1871년부터 -5% 이상 하락 사건 전부 →
                       </Link>
                     </div>
                   )}

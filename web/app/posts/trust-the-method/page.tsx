@@ -99,7 +99,7 @@ export default function TrustTheMethodPage() {
           <Link href="/posts/market-history" className="text-blue-600 dark:text-blue-400 underline underline-offset-2">
             조정장 역사서
           </Link>
-          에는 1871년부터 S&P500이 -5% 이상 빠진 사건 481건이 전부 기록돼 있다.
+          에는 1871년부터 S&P500이 -5% 이상 빠진 사건이 전부 기록돼 있다.
           S&P500 장기 차트에 그 구간을 겹쳐 보면, 하나하나는 공포스러웠지만 전체 흐름에서는 작은 점에 불과하다는 걸 알 수 있다.
         </P>
 
@@ -202,7 +202,7 @@ export default function TrustTheMethodPage() {
               <span className="text-blue-400 dark:text-blue-500 text-sm mt-0.5 shrink-0">→</span>
               <div>
                 <div className="text-sm font-semibold text-gray-800 dark:text-gray-200 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                  조정장 역사서 — 1871년부터 481개 하락 사건
+                  조정장 역사서 — 1871년부터 -5% 이상 하락 사건 전부
                 </div>
                 <div className="text-xs text-gray-400 dark:text-gray-500 mt-0.5">S&P500 장기 차트에 모든 하락 구간 오버레이 + 전체 사건 목록</div>
               </div>

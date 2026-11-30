@@ -1246,3 +1246,12 @@ withdrawal_more_ideas.py        → withdrawal_more_ideas.json
 - **주의:** 출처 EPS가 2014년 1분기 +26%, 2015년 1분기 −23%로 계단처럼 바뀜(산출 방식 변화로 보임). Siblis Research 연말 PER(2016~2025)과 0.7~9.2배 포인트 차이. 화면에서 2014→2015를 걸치는 구간에 ⚠ 표시
 - 결과: 10년 연평균 중간값 11.46%, 손실 3번(1998·1999·2000년 말 매수)
 - 사용처: `/private/ndx?s=NDX` (나스닥100 목록 맨 위 카드), 화면은 S&P 500과 같은 `SpxIndexView`
+
+#### 조정장 역사서 — 하락 사건 계산 (2026-11-30, 사용자 요청)
+- `web/public/data/market_history_sp500.json` (~610 KB), `web/public/data/market_history_ndx.json` (~280 KB) · 스크립트 `web/scripts/build-market-history.mjs`(Node, `prebuild`에서 자동 실행) · 워크플로 `update-market-history.yml`(매주 토요일 KST 09:20, 가격 덧붙인 뒤 다시 생성, 바뀐 주에만 커밋)
+- 입력: `web/public/sp500.csv`(1928-01~), `web/public/ndx.csv`(1985-10~, 그 이전은 공식 나스닥100 아님), `web/public/data/sp500_corrections_history.json`(수기 목록 — 원인·특징 설명과 1928년 이전 사건), `web/public/data/fed_funds_rate.json`
+- 기준: 종가. 조정 = 고점 대비 -5% 이상, 고점 회복 시 종료. 하락장(-20% 이상)은 시작 고점 회복 전에 직전 저점을 다시 깨면 같은 하락장(중간 반등 병합, 2002-10-09처럼 -20% 미만 재하락 신저점도 흡수). 하락장 안의 조정은 제외 → 사건끼리 겹치지 않음
+- 결과(가격 기준일 2026-11-24): S&P500 158건(S1·A5·B10·C14·D11·E27·F90, 1928년 이전 수기 28건 포함, 하락장 16건), 나스닥100 96건. marketcycleview.com `/correction-grades`와 같은 계산
+- 기존 수기 목록 오류(중복 13·겹침 163·하락률 1%p 이상 오차 15·회복일 오차 67·주말 날짜 10)를 대신함. 수기 파일은 설명 원본으로 유지
+- 같이 고친 것: `sp500.csv` 6일(2025-09-29·10-01·10-07·10-08·10-09, 2026-06-04), `ndx.csv` 7일(2000-04-14·2000-12-15·2001-07-02·2006-03-08·2016-04-18·2026-05-07·07-09) 종가를 야후 일봉·marketcycleview DB 두 곳이 일치하는 값으로 수정. 2026-10-31 이후 종가를 같은 DB 값으로 덧붙임(야후 일봉과 일치 확인)
+- 사용처: `/posts/market-history` (장기 차트 음영, "지금 하락과 비슷했던 과거" 비교, 사건 목록)

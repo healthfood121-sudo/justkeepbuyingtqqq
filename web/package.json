@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/build-cycle-study.mjs",
+    "prebuild": "node scripts/build-cycle-study.mjs && node scripts/build-market-history.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
