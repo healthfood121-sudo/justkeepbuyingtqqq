@@ -5,19 +5,19 @@
   "benchmark": "S&P 500",
   "note": "1996년 5월 상장(BRK-B). 분할 이력: 2010-01-21 50:1(BRK-A 1주 = BRK-B 1500주). 배당 없음.",
   "current": {
-    "price": 580.79,
-    "pe": 16.2,
+    "price": 581.95,
+    "pe": 16.3,
     "divYield": 0,
-    "eps": 35.82
+    "eps": 35.73
   },
   "fullPeriod": {
     "start_date": "1996-05-09",
-    "end_date": "2026-11-28",
+    "end_date": "2026-12-05",
     "start_price": 23.2,
-    "end_price": 580.79,
+    "end_price": 581.95,
     "years": 30.6,
     "cagr": 11.11,
-    "multiple": 25.0341
+    "multiple": 25.0841
   },
   "stats": {
     "n": 20,
@@ -258,101 +258,101 @@
     {
       "buyYear": 2016,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 9.9,
       "cagr": 13.68,
-      "multiple": 3.5636,
+      "multiple": 3.5707,
       "isComplete": false,
-      "benchCagr": 14.52,
-      "diff": -0.84
+      "benchCagr": 14.49,
+      "diff": -0.81
     },
     {
       "buyYear": 2017,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 8.9,
       "cagr": 12.82,
-      "multiple": 2.93,
+      "multiple": 2.9359,
       "isComplete": false,
-      "benchCagr": 13.72,
-      "diff": -0.9
+      "benchCagr": 13.7,
+      "diff": -0.88
     },
     {
       "buyYear": 2018,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 7.9,
-      "cagr": 14.13,
-      "multiple": 2.8445,
+      "cagr": 14.12,
+      "multiple": 2.8502,
       "isComplete": false,
-      "benchCagr": 16.24,
-      "diff": -2.11
+      "benchCagr": 16.21,
+      "diff": -2.09
     },
     {
       "buyYear": 2019,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 6.9,
-      "cagr": 14.6,
-      "multiple": 2.5642,
+      "cagr": 14.59,
+      "multiple": 2.5693,
       "isComplete": false,
-      "benchCagr": 14.19,
-      "diff": 0.41
+      "benchCagr": 14.15,
+      "diff": 0.44
     },
     {
       "buyYear": 2020,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 5.9,
-      "cagr": 16.81,
-      "multiple": 2.5048,
+      "cagr": 16.79,
+      "multiple": 2.5098,
       "isComplete": false,
-      "benchCagr": 13.5,
-      "diff": 3.31
+      "benchCagr": 13.46,
+      "diff": 3.33
     },
     {
       "buyYear": 2021,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 4.9,
-      "cagr": 14.48,
-      "multiple": 1.9424,
+      "cagr": 14.47,
+      "multiple": 1.9463,
       "isComplete": false,
-      "benchCagr": 10.62,
-      "diff": 3.86
+      "benchCagr": 10.59,
+      "diff": 3.88
     },
     {
       "buyYear": 2022,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 3.9,
-      "cagr": 17.53,
-      "multiple": 1.8802,
+      "cagr": 17.49,
+      "multiple": 1.8839,
       "isComplete": false,
-      "benchCagr": 19.47,
-      "diff": -1.94
+      "benchCagr": 19.38,
+      "diff": -1.89
     },
     {
       "buyYear": 2023,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 2.9,
-      "cagr": 18.24,
-      "multiple": 1.6284,
+      "cagr": 18.19,
+      "multiple": 1.6317,
       "isComplete": false,
-      "benchCagr": 17.21,
-      "diff": 1.03
+      "benchCagr": 17.1,
+      "diff": 1.09
     },
     {
       "buyYear": 2024,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 1.9,
-      "cagr": 13.87,
-      "multiple": 1.2813,
+      "cagr": 13.84,
+      "multiple": 1.2839,
       "isComplete": false,
-      "benchCagr": 13.33,
-      "diff": 0.54
+      "benchCagr": 13.21,
+      "diff": 0.63
     }
   ],
   "loss5y": [

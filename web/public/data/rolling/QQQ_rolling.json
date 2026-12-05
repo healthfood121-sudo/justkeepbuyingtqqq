@@ -6,19 +6,19 @@
   "type": "etf",
   "note": "합성가격: NDX 일별수익률 기반, 스왑금리(SOFR+0.50%/년)·운용보수 차감. 1985-10-01 이전은 스플라이스 전 구간 (NDX 공식 출범 전). 실제 ETF 상장일과 무관하게 NDX 역사 전체 시뮬레이션. | QQQ 운용보수: 0.20%/년",
   "current": {
-    "price": 650.99,
-    "pe": 26.8,
-    "divYield": 0.45,
+    "price": 654.41,
+    "pe": 24.6,
+    "divYield": 0.47,
     "eps": null
   },
   "fullPeriod": {
     "start_date": "1971-02-05",
-    "end_date": "2026-11-28",
+    "end_date": "2026-12-05",
     "start_price": 100.0,
-    "end_price": 650.99,
+    "end_price": 654.41,
     "years": 55.8,
-    "cagr": 3.41,
-    "multiple": 6.5099
+    "cagr": 3.42,
+    "multiple": 6.5441
   },
   "stats": {
     "n": 45,
@@ -534,101 +534,101 @@
     {
       "buyYear": 2016,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 9.9,
-      "cagr": 19.54,
-      "multiple": 5.8623,
+      "cagr": 19.56,
+      "multiple": 5.8931,
       "isComplete": false,
-      "benchCagr": 14.52,
-      "diff": 5.02
+      "benchCagr": 14.49,
+      "diff": 5.07
     },
     {
       "buyYear": 2017,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 8.9,
-      "cagr": 18.15,
-      "multiple": 4.4189,
+      "cagr": 18.18,
+      "multiple": 4.4421,
       "isComplete": false,
-      "benchCagr": 13.72,
-      "diff": 4.43
+      "benchCagr": 13.7,
+      "diff": 4.48
     },
     {
       "buyYear": 2018,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 7.9,
-      "cagr": 20.69,
-      "multiple": 4.4245,
+      "cagr": 20.71,
+      "multiple": 4.4477,
       "isComplete": false,
-      "benchCagr": 16.24,
-      "diff": 4.45
+      "benchCagr": 16.21,
+      "diff": 4.5
     },
     {
       "buyYear": 2019,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 6.9,
-      "cagr": 18.25,
-      "multiple": 3.184,
+      "cagr": 18.28,
+      "multiple": 3.2007,
       "isComplete": false,
-      "benchCagr": 14.19,
-      "diff": 4.06
+      "benchCagr": 14.15,
+      "diff": 4.13
     },
     {
       "buyYear": 2020,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 5.9,
-      "cagr": 13.79,
-      "multiple": 2.1454,
+      "cagr": 13.84,
+      "multiple": 2.1567,
       "isComplete": false,
-      "benchCagr": 13.5,
-      "diff": 0.29
+      "benchCagr": 13.46,
+      "diff": 0.38
     },
     {
       "buyYear": 2021,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 4.9,
-      "cagr": 11.2,
-      "multiple": 1.6838,
+      "cagr": 11.27,
+      "multiple": 1.6926,
       "isComplete": false,
-      "benchCagr": 10.62,
-      "diff": 0.58
+      "benchCagr": 10.59,
+      "diff": 0.68
     },
     {
       "buyYear": 2022,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 3.9,
-      "cagr": 26.38,
-      "multiple": 2.4973,
+      "cagr": 26.4,
+      "multiple": 2.5104,
       "isComplete": false,
-      "benchCagr": 19.47,
-      "diff": 6.91
+      "benchCagr": 19.38,
+      "diff": 7.02
     },
     {
       "buyYear": 2023,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 2.9,
-      "cagr": 17.85,
-      "multiple": 1.6127,
+      "cagr": 17.93,
+      "multiple": 1.6211,
       "isComplete": false,
-      "benchCagr": 17.21,
-      "diff": 0.64
+      "benchCagr": 17.1,
+      "diff": 0.83
     },
     {
       "buyYear": 2024,
       "sellYear": 2026,
-      "sellDate": "2026-11-28",
+      "sellDate": "2026-12-05",
       "yearsActual": 1.9,
-      "cagr": 14.01,
-      "multiple": 1.2842,
+      "cagr": 14.17,
+      "multiple": 1.2909,
       "isComplete": false,
-      "benchCagr": 13.33,
-      "diff": 0.68
+      "benchCagr": 13.21,
+      "diff": 0.96
     }
   ],
   "loss5y": [
