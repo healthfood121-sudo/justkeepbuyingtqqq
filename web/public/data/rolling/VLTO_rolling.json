@@ -5,19 +5,19 @@
   "benchmark": "S&P 500",
   "note": "",
   "current": {
-    "price": 115.61,
-    "pe": 28.8,
-    "divYield": 0.45,
+    "price": 115.45,
+    "pe": 28.7,
+    "divYield": 0.52,
     "eps": 4.02
   },
   "fullPeriod": {
     "start_date": "2023-10-04",
-    "end_date": "2026-12-13",
+    "end_date": "2026-12-19",
     "start_price": 76.7338,
-    "end_price": 115.61,
+    "end_price": 115.45,
     "years": 3.2,
-    "cagr": 13.7,
-    "multiple": 1.5066
+    "cagr": 13.58,
+    "multiple": 1.5046
   },
   "stats": {
     "n": 0,
@@ -38,24 +38,24 @@
     {
       "buyYear": 2023,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
+      "sellDate": "2026-12-19",
       "yearsActual": 3.0,
-      "cagr": 12.71,
-      "multiple": 1.4234,
+      "cagr": 12.58,
+      "multiple": 1.4214,
       "isComplete": false,
-      "benchCagr": 15.71,
-      "diff": -3.0
+      "benchCagr": 16.91,
+      "diff": -4.33
     },
     {
       "buyYear": 2024,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
-      "yearsActual": 1.9,
-      "cagr": 7.2,
-      "multiple": 1.1452,
+      "sellDate": "2026-12-19",
+      "yearsActual": 2.0,
+      "cagr": 7.07,
+      "multiple": 1.1437,
       "isComplete": false,
-      "benchCagr": 11.22,
-      "diff": -4.02
+      "benchCagr": 13.0,
+      "diff": -5.93
     }
   ],
   "loss5y": [],

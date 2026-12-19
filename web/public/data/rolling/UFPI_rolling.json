@@ -5,19 +5,19 @@
   "benchmark": "S&P 500",
   "note": "",
   "current": {
-    "price": 77.35,
-    "pe": 18.8,
-    "divYield": 1.86,
-    "eps": 4.11
+    "price": 71.07,
+    "pe": 17.9,
+    "divYield": 2.01,
+    "eps": 3.97
   },
   "fullPeriod": {
     "start_date": "1993-11-10",
-    "end_date": "2026-12-13",
+    "end_date": "2026-12-19",
     "start_price": 1.984,
-    "end_price": 77.35,
+    "end_price": 71.07,
     "years": 33.1,
-    "cagr": 11.71,
-    "multiple": 38.9869
+    "cagr": 11.42,
+    "multiple": 35.8216
   },
   "stats": {
     "n": 23,
@@ -291,101 +291,101 @@
     {
       "buyYear": 2016,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
-      "yearsActual": 9.9,
-      "cagr": 9.84,
-      "multiple": 2.5449,
+      "sellDate": "2026-12-19",
+      "yearsActual": 10.0,
+      "cagr": 8.9,
+      "multiple": 2.3383,
       "isComplete": false,
-      "benchCagr": 14.09,
-      "diff": -4.25
+      "benchCagr": 14.45,
+      "diff": -5.55
     },
     {
       "buyYear": 2017,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
+      "sellDate": "2026-12-19",
       "yearsActual": 9.0,
-      "cagr": 9.66,
-      "multiple": 2.2826,
+      "cagr": 8.61,
+      "multiple": 2.0973,
       "isComplete": false,
-      "benchCagr": 13.26,
-      "diff": -3.6
+      "benchCagr": 13.65,
+      "diff": -5.04
     },
     {
       "buyYear": 2018,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
+      "sellDate": "2026-12-19",
       "yearsActual": 8.0,
-      "cagr": 16.07,
-      "multiple": 3.2702,
+      "cagr": 14.81,
+      "multiple": 3.0047,
       "isComplete": false,
-      "benchCagr": 15.7,
-      "diff": 0.37
+      "benchCagr": 16.14,
+      "diff": -1.33
     },
     {
       "buyYear": 2019,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
+      "sellDate": "2026-12-19",
       "yearsActual": 7.0,
-      "cagr": 8.49,
-      "multiple": 1.762,
+      "cagr": 7.16,
+      "multiple": 1.6189,
       "isComplete": false,
-      "benchCagr": 13.58,
-      "diff": -5.09
+      "benchCagr": 14.09,
+      "diff": -6.93
     },
     {
       "buyYear": 2020,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
-      "yearsActual": 5.9,
-      "cagr": 7.03,
-      "multiple": 1.4984,
+      "sellDate": "2026-12-19",
+      "yearsActual": 6.0,
+      "cagr": 5.51,
+      "multiple": 1.3768,
       "isComplete": false,
-      "benchCagr": 12.8,
-      "diff": -5.77
+      "benchCagr": 13.39,
+      "diff": -7.88
     },
     {
       "buyYear": 2021,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
+      "sellDate": "2026-12-19",
       "yearsActual": 5.0,
-      "cagr": -2.17,
-      "multiple": 0.8969,
+      "cagr": -3.82,
+      "multiple": 0.8241,
       "isComplete": false,
-      "benchCagr": 9.83,
-      "diff": -12.0
+      "benchCagr": 10.53,
+      "diff": -14.35
     },
     {
       "buyYear": 2022,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
+      "sellDate": "2026-12-19",
       "yearsActual": 4.0,
-      "cagr": 0.73,
-      "multiple": 1.0292,
+      "cagr": -1.4,
+      "multiple": 0.9456,
       "isComplete": false,
-      "benchCagr": 18.3,
-      "diff": -17.57
+      "benchCagr": 19.21,
+      "diff": -20.61
     },
     {
       "buyYear": 2023,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
+      "sellDate": "2026-12-19",
       "yearsActual": 3.0,
-      "cagr": -13.93,
-      "multiple": 0.6422,
+      "cagr": -16.29,
+      "multiple": 0.59,
       "isComplete": false,
-      "benchCagr": 15.71,
-      "diff": -29.64
+      "benchCagr": 16.91,
+      "diff": -33.2
     },
     {
       "buyYear": 2024,
       "sellYear": 2026,
-      "sellDate": "2026-12-13",
-      "yearsActual": 1.9,
-      "cagr": -16.24,
-      "multiple": 0.708,
+      "sellDate": "2026-12-19",
+      "yearsActual": 2.0,
+      "cagr": -19.65,
+      "multiple": 0.6505,
       "isComplete": false,
-      "benchCagr": 11.22,
-      "diff": -27.46
+      "benchCagr": 13.0,
+      "diff": -32.65
     }
   ],
   "loss5y": [
