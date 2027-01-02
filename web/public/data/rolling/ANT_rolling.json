@@ -3,21 +3,21 @@
   "name": "앤트로픽",
   "currency": "USD",
   "benchmark": "S&P 500",
-  "note": "2026-11-19 상장 첫날 — 주가 기록 없음(첫 거래가 111.50달러, 보도). 이익이 없어 PER 없음.",
+  "note": "",
   "current": {
-    "price": 111.5,
-    "pe": null,
+    "price": 144.7,
+    "pe": -347.0,
     "divYield": 0,
-    "eps": null
+    "eps": -9.49
   },
   "fullPeriod": {
     "start_date": "2026-11-19",
-    "end_date": "2026-11-19",
-    "start_price": 111.5,
-    "end_price": 111.5,
-    "years": 0,
-    "cagr": 0,
-    "multiple": 1
+    "end_date": "2026-12-31",
+    "start_price": 97.17,
+    "end_price": 144.7,
+    "years": 0.1,
+    "cagr": 3091.01,
+    "multiple": 1.4891
   },
   "stats": {
     "n": 0,
